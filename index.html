@@ -1,0 +1,387 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blog despre Epidemii</title>
+
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background:#e8f5e9;
+            color:#1b4332;
+            line-height:1.8;
+            scroll-behavior:smooth;
+        }
+
+        header{
+            height:100vh;
+            background:
+            linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+            url('https://images.unsplash.com/photo-1584036561566-baf8f5f1b144');
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+            padding:20px;
+        }
+
+        header h1{
+            font-size:60px;
+            margin-bottom:20px;
+        }
+
+        header p{
+            font-size:22px;
+            max-width:800px;
+        }
+
+        nav{
+            background:#1b4332;
+            padding:15px;
+            position:sticky;
+            top:0;
+            z-index:1000;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#95d5b2;
+        }
+
+        .container{
+            width:85%;
+            margin:auto;
+            padding:50px 0;
+        }
+
+        .card{
+            background:white;
+            margin-bottom:50px;
+            padding:30px;
+            border-radius:20px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .card h2{
+            color:#2d6a4f;
+            margin-bottom:20px;
+            font-size:36px;
+        }
+
+        .card h3{
+            margin-top:25px;
+            color:#40916c;
+        }
+
+        .card p{
+            margin-top:15px;
+            text-align:justify;
+            font-size:18px;
+        }
+
+        .card img{
+            width:100%;
+            border-radius:15px;
+            margin-top:25px;
+            transition:0.5s;
+        }
+
+        .card img:hover{
+            transform:scale(1.02);
+        }
+
+        .highlight{
+            background:#d8f3dc;
+            padding:20px;
+            border-left:7px solid #2d6a4f;
+            margin-top:25px;
+            border-radius:10px;
+        }
+
+        footer{
+            background:#1b4332;
+            color:white;
+            text-align:center;
+            padding:30px;
+            margin-top:40px;
+        }
+
+        @media(max-width:768px){
+
+            header h1{
+                font-size:40px;
+            }
+
+            header p{
+                font-size:18px;
+            }
+
+            .card h2{
+                font-size:28px;
+            }
+
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header>
+
+        <div data-aos="zoom-in">
+
+            <h1>Epidemii care au schimbat lumea</h1>
+
+            <p>
+                Descoperă informații despre cele mai periculoase epidemii din istorie,
+                efectele lor asupra populației și modul în care medicina a evoluat
+                pentru a combate bolile infecțioase.
+            </p>
+
+        </div>
+
+    </header>
+
+    <!-- NAVBAR -->
+    <nav>
+        <a href="#definitie">Definiție</a>
+        <a href="#ciuma">Ciuma Neagră</a>
+        <a href="#malarie">Malaria</a>
+        <a href="#preventie">Prevenție</a>
+    </nav>
+
+    <!-- CONTENT -->
+    <div class="container">
+
+        <!-- DEFINITIE -->
+        <section class="card" id="definitie" data-aos="fade-up">
+
+            <h2>Ce este o epidemie?</h2>
+
+            <p>
+                O epidemie reprezintă răspândirea rapidă a unei boli infecțioase
+                într-o anumită regiune sau comunitate, afectând un număr foarte mare
+                de persoane într-un timp scurt. Epidemiile au existat încă din
+                cele mai vechi timpuri și au influențat dezvoltarea societății,
+                economiei și medicinei.
+            </p>
+
+            <p>
+                De-a lungul istoriei, oamenii au fost afectați de numeroase epidemii,
+                precum ciuma, variola, holera sau malaria. Lipsa igienei, lipsa
+                cunoștințelor medicale și condițiile de trai dificile au favorizat
+                răspândirea acestor boli.
+            </p>
+
+            <p>
+                În prezent, datorită progresului medicinei, multe epidemii pot fi
+                controlate prin vaccinuri, tratamente și măsuri de prevenție.
+                Totuși, bolile infecțioase continuă să reprezinte un pericol
+                pentru sănătatea publică la nivel mondial.
+            </p>
+
+            <div class="highlight">
+                <b>Important:</b> O epidemie care se răspândește la nivel global
+                poartă numele de pandemie.
+            </div>
+
+            <img
+            src="https://upload.wikimedia.org/wikipedia/commons/3/3f/CDC-Global_Health.jpg"
+            alt="Imagine epidemie">
+
+        </section>
+
+        <!-- CIUMA -->
+        <section class="card" id="ciuma" data-aos="fade-right">
+
+            <h2>Ciuma Neagră</h2>
+
+            <p>
+                Ciuma Neagră a fost una dintre cele mai devastatoare pandemii
+                din istoria omenirii. Epidemia a izbucnit în Europa în anul 1347
+                și a provocat moartea a milioane de oameni.
+            </p>
+
+            <h3>Originea bolii</h3>
+
+            <p>
+                Boala era cauzată de bacteria <i>Yersinia pestis</i>,
+                transmisă prin puricii care trăiau pe șobolani.
+                Comerțul intens dintre Asia și Europa a contribuit
+                la răspândirea rapidă a epidemiei.
+            </p>
+
+            <img
+            src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Black_Death.jpg"
+            alt="Răspândirea ciumei negre">
+
+            <h3>Simptome</h3>
+
+            <p>
+                Persoanele infectate prezentau febră foarte mare,
+                dureri severe, slăbiciune extremă și umflături
+                dureroase numite buboaie. În multe cazuri,
+                boala provoca moartea în doar câteva zile.
+            </p>
+
+            <div class="highlight">
+                Rata mortalității era extrem de ridicată deoarece
+                în Evul Mediu nu existau antibiotice sau tratamente eficiente.
+            </div>
+
+            <h3>Doctorii ciumei</h3>
+
+            <p>
+                În timpul epidemiei, medicii purtau costume speciale
+                cu măști în formă de cioc de pasăre.
+                Ei credeau că aerul contaminat răspândește boala,
+                iar în interiorul măștii puneau plante aromatice
+                pentru protecție.
+            </p>
+
+            <img
+            src="https://upload.wikimedia.org/wikipedia/commons/2/21/Plague_doctors.jpg"
+            alt="Doctorii ciumei negre">
+
+            <h3>Impact asupra lumii</h3>
+
+            <p>
+                Ciuma Neagră a schimbat complet societatea europeană.
+                Populația a scăzut dramatic, multe orașe au rămas
+                pustii, iar economia a fost afectată grav.
+                Totuși, epidemia a dus și la dezvoltarea medicinei
+                și a măsurilor de igienă.
+            </p>
+
+        </section>
+
+        <!-- MALARIA -->
+        <section class="card" id="malarie" data-aos="fade-left">
+
+            <h2>Malaria</h2>
+
+            <p>
+                Malaria este o boală infecțioasă gravă transmisă prin
+                înțepătura țânțarilor infectați din genul <i>Anopheles</i>.
+                Această boală afectează milioane de persoane anual,
+                mai ales în Africa, Asia și America de Sud.
+            </p>
+
+            <h3>Cum se transmite?</h3>
+
+            <p>
+                Parazitul responsabil pentru boală face parte din
+                genul <i>Plasmodium</i>. Atunci când un țânțar infectat
+                înțeapă o persoană, parazitul ajunge în sânge și atacă
+                ficatul și globulele roșii.
+            </p>
+
+            <img
+            src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Anopheles_stephensi.jpeg"
+            alt="Țânțar Anopheles">
+
+            <h3>Simptomele malariei</h3>
+
+            <p>
+                Persoanele bolnave pot avea febră mare, frisoane,
+                dureri musculare, greață și oboseală severă.
+                Dacă nu este tratată la timp, malaria poate deveni mortală.
+            </p>
+
+            <h3>Tratament și prevenție</h3>
+
+            <p>
+                În prezent există medicamente eficiente împotriva malariei,
+                iar prevenția include folosirea plaselor anti-țânțari,
+                insecticidelor și evitarea zonelor cu risc ridicat.
+            </p>
+
+            <img
+            src="https://upload.wikimedia.org/wikipedia/commons/0/00/Malaria_Test.jpg"
+            alt="Test pentru malarie">
+
+            <div class="highlight">
+                Organizația Mondială a Sănătății desfășoară constant
+                campanii pentru reducerea numărului de cazuri de malarie.
+            </div>
+
+        </section>
+
+        <!-- PREVENTIE -->
+        <section class="card" id="preventie" data-aos="zoom-in-up">
+
+            <h2>Importanța prevenirii epidemiilor</h2>
+
+            <p>
+                Prevenirea epidemiilor este esențială pentru protejarea
+                sănătății populației. Măsurile de igienă, vaccinarea
+                și accesul la servicii medicale pot reduce semnificativ
+                răspândirea bolilor infecțioase.
+            </p>
+
+            <p>
+                Spălarea mâinilor, dezinfectarea suprafețelor și evitarea
+                contactului cu persoanele bolnave sunt metode importante
+                pentru limitarea transmiterii bolilor.
+            </p>
+
+            <p>
+                Cercetarea medicală modernă continuă să dezvolte vaccinuri
+                și tratamente noi pentru combaterea epidemiilor și
+                protejarea generațiilor viitoare.
+            </p>
+
+            <img
+            src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Medical_mask.jpg"
+            alt="Prevenirea epidemiilor">
+
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>Blog educațional despre epidemii</h3>
+
+        <p>
+            Realizat în HTML, CSS și animații JavaScript
+        </p>
+
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1500
+        });
+    </script>
+
+</body>
+</html>
